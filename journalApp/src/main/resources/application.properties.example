@@ -1,0 +1,5 @@
+# Copy this file to application.properties and fill in your MongoDB Atlas credentials.
+spring.data.mongodb.uri=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/journaldb?retryWrites=true&w=majority
+spring.data.mongodb.database=journaldb
+spring.data.mongodb.auto-index-creation=true
+server.port=8081
